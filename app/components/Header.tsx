@@ -107,7 +107,7 @@ export default function Header() {
             <span className="city">Bengaluru</span>
           </span>
           {link(RESUME_URL) && (
-            <a className="res" href={RESUME_URL}>
+            <a className="res" href={RESUME_URL} target="_blank" rel="noopener noreferrer">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{DL}</svg>
               Resume
             </a>

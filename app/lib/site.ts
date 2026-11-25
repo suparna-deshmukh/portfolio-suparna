@@ -2,7 +2,7 @@
 import { m } from './metrics'
 import { PROJECTS } from './content'
 
-export const RESUME_URL = '/Suparna-Deshmukh-Resume.pdf' // generated: scripts/build-resume-pdf.mjs
+export const RESUME_URL = 'https://drive.google.com/file/d/1mbEX7v_IMRsPxqmSlAT6G2uDp99k0KXl/view?usp=sharing' // Suparna's resume, hosted on Google Drive
 /** Canonical origin for metadata. Set NEXT_PUBLIC_SITE_URL once a domain exists (Section 7 #13). */
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3210'
 

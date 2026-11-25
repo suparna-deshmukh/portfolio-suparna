@@ -85,7 +85,7 @@ export default function SocialCards() {
       <GitHubCard />
 
       {link(RESUME_URL) && (
-      <a className="pc pc-cv" href={RESUME_URL} aria-label="Read my resume (PDF download)">
+      <a className="pc pc-cv" href={RESUME_URL} {...linkProps} aria-label="Open my resume on Google Drive, opens in a new tab">
         <span className="cv-stage" aria-hidden="true">
           <span className="cv-back" />
           <span className="cv-paper">
@@ -95,7 +95,7 @@ export default function SocialCards() {
           <span className="cv-front" />
         </span>
         <span className="pc-id"><b>Resume</b><small>PDF · one page</small></span>
-        <span className="pc-act">Download my resume <span className="pc-arr" aria-hidden="true">↓</span></span>
+        <span className="pc-act">Open my resume <span className="pc-arr" aria-hidden="true">↗</span></span>
       </a>
       )}
     </div>
