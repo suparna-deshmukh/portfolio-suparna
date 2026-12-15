@@ -116,7 +116,7 @@ export const METRICS: Record<string, Metric> = {
   'd3-records': M({ id: 'd3-records', shown: '45K', num: 45, unit: 'count', source: 'Growth attribution — neobank campaign records', asOf: '2025' }),
   'd4-records': M({ id: 'd4-records', shown: '100K+', num: 100, unit: 'count', source: 'Loan risk — LendingClub records queried via SQL', asOf: '2025' }),
   'd4-risk': M({ id: 'd4-risk', shown: '5', num: 5, unit: 'count', source: 'Loan risk — risk profiles from RFM-style segmentation', asOf: '2025' }),
-  'd4-identify': M({ id: 'd4-identify', shown: '~42%', num: 42, unit: '%', source: 'Loan risk — defaults identified across 5 risk segments at the precision-recall break-even (logistic regression, 19,997-loan held-out test set, ROC-AUC 0.725)', asOf: 'Dec 2026' }),
+  'd4-identify': M({ id: 'd4-identify', shown: '~42%', num: 42, unit: '%', source: 'Loan risk — defaults identified across 5 risk segments at the precision-recall break-even (logistic regression, 19,997-loan held-out test set, ROC-AUC 0.729)', asOf: 'Dec 2026' }),
 
   // ── Projects · AskCart ──
   'ac-null': M({ id: 'ac-null', shown: '8%', num: 12, den: 150, n: 150, unit: '%', source: 'AskCart MVP — null search results after guided follow-up', asOf: 'Aug 2026' }),

@@ -520,7 +520,7 @@ export const DATA_LEDGERS: DataLedger[] = [
     provenance: 'public',
     points: [
       'Queried **100K+ loan records** via SQL; engineered borrower features and segmented users into **5 distinct credit risk profiles** using RFM.',
-      'Built a **logistic regression** default model (ROC-AUC **0.725**); at its break-even operating point it identifies **~42% of defaults** across the risk segments.',
+      'Built a **logistic regression** default model (ROC-AUC **0.729**); at its break-even operating point it identifies **~42% of defaults** across the risk segments.',
     ],
     result: m('d4-identify').shown,
     resultMetric: 'd4-identify',
