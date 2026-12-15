@@ -798,7 +798,7 @@ Anatomy (D-2), identical for all four:
 | 01 | Mutual Fund Activation & Retention (rank 1) | Synthetic data (AMFI-style) | 50K users (Scale) | cohort heatmap (illustrative) |
 | 02 | Growth Attribution & CAC Optimization (rank 2) | — (chip hidden, pending D2) | −28% CAC (Modeled) | channel bars (illustrative) |
 | 03 | Content Virality Prediction & Segmentation (rank 3) | Public data (YouTube Trending) | 82% AUC (Result) | spike line + 82% AUC chip (illustrative) |
-| 04 | Loan Risk Segmentation & Default Prediction (rank 4) | Public data (LendingClub) | 100K+ records (Scale) | risk donut (illustrative) |
+| 04 | Loan Risk Segmentation & Default Prediction (rank 4) | Public data (LendingClub) | ~42% of defaults identified across 5 risk segments (Modeled) | risk donut (illustrative) |
 
 The card numbers now follow the visual order (QA-12 renumbered 01–04;
 `DATA_LEDGERS[].n` matches display position).
